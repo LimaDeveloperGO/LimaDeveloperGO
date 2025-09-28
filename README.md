@@ -5,7 +5,7 @@
 </div>
 
 <div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=00D9FF&center=true&vCenter=true&width=435&lines=Desenvolvedor+Full+Stack;Especialista+em+Go+%26+React;Apaixonado+por+tecnologia;Always+learning+new+things" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=00D9FF&center=true&vCenter=true&width=435&lines=Desenvolvedor+Full+Stack;Especialista+em+Go+%26+React;Apaixonado+por+tecnologia;Always+learning+new+things;GO+Diego+Go;" alt="Typing SVG" />
 </div>
 
 ---
